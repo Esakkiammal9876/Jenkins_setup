@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="1" total="2" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-20T10:57:02 IST" name="Default suite" finished-at="2026-03-20T10:57:09 IST" duration-ms="7011">
+    <groups>
+    </groups>
+    <test started-at="2026-03-20T10:57:02 IST" name="Default test" finished-at="2026-03-20T10:57:09 IST" duration-ms="7011">
+      <class name="J1.jen">
+        <test-method is-config="true" signature="entering()[pri:0, instance:J1.jen@563e4951]" started-at="2026-03-20T10:57:02 IST" name="entering" finished-at="2026-03-20T10:57:07 IST" duration-ms="4535" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- entering -->
+        <test-method is-config="true" signature="max()[pri:0, instance:J1.jen@563e4951]" started-at="2026-03-20T10:57:07 IST" name="max" finished-at="2026-03-20T10:57:07 IST" duration-ms="68" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- max -->
+        <test-method is-config="true" signature="ref()[pri:0, instance:J1.jen@563e4951]" started-at="2026-03-20T10:57:07 IST" name="ref" finished-at="2026-03-20T10:57:07 IST" duration-ms="302" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ref -->
+        <test-method signature="title()[pri:0, instance:J1.jen@563e4951]" started-at="2026-03-20T10:57:07 IST" name="title" finished-at="2026-03-20T10:57:09 IST" duration-ms="1561" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- title -->
+        <test-method is-config="true" signature="deleting()[pri:0, instance:J1.jen@563e4951]" started-at="2026-03-20T10:57:09 IST" name="deleting" finished-at="2026-03-20T10:57:09 IST" duration-ms="56" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleting -->
+        <test-method is-config="true" signature="gettingurl()[pri:0, instance:J1.jen@563e4951]" started-at="2026-03-20T10:57:09 IST" name="gettingurl" finished-at="2026-03-20T10:57:09 IST" duration-ms="21" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- gettingurl -->
+        <test-method is-config="true" signature="closing()[pri:0, instance:J1.jen@563e4951]" started-at="2026-03-20T10:57:09 IST" name="closing" finished-at="2026-03-20T10:57:09 IST" duration-ms="385" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closing -->
+      </class> <!-- J1.jen -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
